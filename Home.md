@@ -1,7 +1,7 @@
 Welcome to the totojab's wiki !
 
 ##Table of content
-1. [Home]()
+1. [Home](scss)
 1. [HTML5]()
 1. CSS
   1. [CSS3]()
