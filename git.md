@@ -30,6 +30,10 @@ git config --global user.email "votre_email@votre_email.com"
 
 ```git checkout mybranch``` : migrates to mybranch.
 
+```git checkout -b mybranch``` : Creates a new branch called "mybranch" and makes it the active branch.
+
+```git branch -d mybranch``` : Deletes mybranch.
+
 ```git merge``` : merges your branch into master.
  
 ```git push``` : Pushes online your modifs.
@@ -38,12 +42,14 @@ git config --global user.email "votre_email@votre_email.com"
 
 ```git remote add origin https://github.com/nomutilisateur/MonProjet.git``` : relie mon repo local avec le repo online.
 
+```git stash``` : stashes any changes from the working directory since last commit. 
+```git stash apply``` : restore stashed changes in the working directory.
+
 ##Revert changes
 If the changes are already in the index, we can restore the index to the last commit using git reset:
-```git reset HEAD somefile.txt```  restores a specific file from the index
+```git reset HEAD somefile.txt```  restores a specific file from the index.
 
-```git reset HEAD```  restore the whole index:
-
+```git reset HEAD```  restore the whole index.
 
 If you have already committed your changes, you can make use of git’s built-in "undo" command called git revert :
 ```git revert 068b9b9```
