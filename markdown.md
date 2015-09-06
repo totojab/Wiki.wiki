@@ -21,6 +21,15 @@ A Second Level Header
 ```
 
 ##Text style
+`<br/>` would return to line.
+
+An other way for blockquote is :
+```markdown
+<blockquote>
+NOTE <br/>
+This is a blockquote.
+</blockquote>
+```
 
 ```markdown
 Some of these words *are emphasized*.
@@ -65,7 +74,7 @@ Ordered:
 1. Wiki
 
 ```
-will make :
+will render :
 
 1. [WhaTV]()
 1. Bround
@@ -100,3 +109,19 @@ my third line of code
 
 '''
 ```
+
+##Tables
+
+```markdown 
+Effort | User Story
+--- | --- | ---
+1 | A change to a messagebox
+2 | -
+```
+
+will render :
+
+Effort | User Story
+--- | --- | ---
+1 | A change to a messagebox
+2 | -
