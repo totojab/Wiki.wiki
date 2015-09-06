@@ -93,8 +93,10 @@ A quicker way is to use the following trick :
 You have to use back accents.
 ```markdown
 '''mylanguage
-..................mycode..................
-..................mycode..................
-..................mycode..................
+
+my first line of code
+my second line of code
+my third line of code
+
 '''
 ```
