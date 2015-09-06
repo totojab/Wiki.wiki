@@ -68,7 +68,3 @@ You can then execute the file using the following command:
 ``` kill -9 7243 ``` : Kill the processus which id is 7243
 
 ``` rm -i filename.txt ``` : remove filename.txt with a confirmation
-
-``` ls ``` : 
-
-``` ls ``` : 
