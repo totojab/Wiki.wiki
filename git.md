@@ -57,6 +57,14 @@ If you have already committed your changes, you can make use of git’s built-in
 
 Git Workflow with aliases
 ==========================
+###At first  
+
+Clone and install a clean local from the remote repo : 
+```
+git clone https://github.com/user/your-repo  
+cd your-repo    
+npm install && bower install
+```
 
 ```gulp test``` : will catch eventually sub dependency packages upgrade issues.
 
@@ -69,6 +77,7 @@ Git Workflow with aliases
 ```git amend``` : allows to edit the last commit message.  
 On vim editor, press *i* to enter in insertion mode, esc to leave it, wq for write and quite.
 
+```git push``` : push the branch to the remote.
 ###Integrate it to master
 
 ```git co master``` : migrates to master.
