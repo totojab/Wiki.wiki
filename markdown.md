@@ -90,7 +90,7 @@ A quicker way is to use the following trick :
 * insert your link (as in the first method explained in this section). 
 
 ##Code
-You have to use back accents.
+You have to use back-accents.
 ```markdown
 '''mylanguage
 
