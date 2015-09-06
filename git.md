@@ -91,8 +91,28 @@ First, initiate a pull request on github, and get approval for your work from yo
 
 ```git ready``` : take all the commits and remake the history of changes. You can squash (make all the commits only one commit). A menu appears in your terminal and you should only use *f* and *r* in the first place. This step is in the end of your pull request, when everybody agrees on the potential conflicts.
 
+When you have just resolved an issue, you should put on the commit comment : ```Fixes #21``` (#21 standing for the issue's id).
+
 ```git push -f``` : overwrites github’s remote version of the branch with your local one. You just rewrote the story. Git doesn't know anymore how to merge my nodes with the online ones, but i force the process.
 
 Than merge the pull request on github : deletes my branch.
 
 ```git bdone``` : comes back to my local repo. Does the same thing than the merge on github (previous step), but does it in my local repo. 
+
+Other useful commands 
+=====================
+
+```git b``` To see all branches
+
+```git d``` To see the differences between master and your branch
+
+```git s``` To see non-committed files
+
+```git l``` To see log messages
+
+```git wip``` Add changes and commit with "WIP" as commit message.
+
+If you want to ungit a repo, just delete the git file with :
+```
+rm -rf .git
+```
