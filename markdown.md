@@ -23,7 +23,7 @@ A Second Level Header
 ##Text style
 `<br/>` would return to line.
 
-An other way for blockquote is :
+An other way for **blockquote** is :
 ```markdown
 <blockquote>
 NOTE <br/>
@@ -38,7 +38,7 @@ Some of these words _are emphasized also_.
 Use two asterisks for **strong emphasis**.
 Or, if you prefer, __use two underscores instead__.
 ```
-To insert links : 
+To insert **links** : 
 
 ```markdown
 [what will appear](http://mylink.com)
