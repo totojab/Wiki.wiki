@@ -102,15 +102,15 @@ Than merge the pull request on github : deletes my branch.
 Other useful commands 
 =====================
 
-```git b``` To see all branches
+```git b``` : To see all branches
 
-```git d``` To see the differences between master and your branch
+```git d``` : To see the differences between master and your branch
 
-```git s``` To see non-committed files
+```git s``` : To see non-committed files
 
-```git l``` To see log messages
+```git l``` : To see log messages
 
-```git wip``` Add changes and commit with "WIP" as commit message.
+```git wip``` : Add changes and commit with "WIP" as commit message.
 
 If you want to ungit a repo, just delete the git file with :
 ```
