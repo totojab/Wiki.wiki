@@ -79,6 +79,7 @@ On vim editor, press *i* to enter in insertion mode, esc to leave it, wq for wri
 
 ```git push``` : push the branch to the remote.
 ###Integrate it to master
+First, initiate a pull request on github, and get approval for your work from your team.
 
 ```git co master``` : migrates to master.
 
