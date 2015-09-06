@@ -12,4 +12,5 @@ Welcome to the totojab's wiki !
 1. [C++]()
 1. [Git](git)
 1. [Markdown](markdown)
+1. [Bash](bash)
 1. [LaTex](latex)
