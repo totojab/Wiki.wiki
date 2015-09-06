@@ -5,7 +5,7 @@ Welcome to the totojab's wiki !
 1. [HTML5]()
 1. CSS
   1. [CSS3]()
-  1. [SCSS](scss)
+  1. [SCSS](sass)
 1. Javascript
    1. [Javascript basics]()
    1. [AngularJS]()
