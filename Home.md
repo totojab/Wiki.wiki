@@ -12,3 +12,4 @@ Welcome to the totojab's wiki !
 1. [C++]()
 1. [Git]()
 1. [Markdown]()
+1. LaTex
