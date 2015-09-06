@@ -51,5 +51,38 @@ If the changes are already in the index, we can restore the index to the last co
 
 ```git reset HEAD```  restore the whole index.
 
-If you have already committed your changes, you can make use of git’s built-in "undo" command called git revert :
+If you have already committed your changes, you can make use of git’s built-in "undo" command called git revert :  
 ```git revert 068b9b9```
+
+
+Git Workflow with aliases
+==========================
+
+```gulp test``` : will catch eventually sub dependency packages upgrade issues.
+
+###Create your new feature
+
+```git cob fix-something``` : creates a branch called "fix-something".
+
+```git cm "fix(area): All the issues"``` : commits the fix with comment. The comments can be normalized as in this example, to make a better understanding for you and your team.
+
+```git amend``` : allows to edit the last commit message.  
+On vim editor, press *i* to enter in insertion mode, esc to leave it, wq for write and quite.
+
+###Integrate it to master
+
+```git co master``` : migrates to master.
+
+```git sync``` : syncs remote master with local master.
+
+```git co fix-something ``` : migrates to the branch named fix-something.
+
+```git merge master``` : merges your branch with master. You just synced last version of master to your local repo. You are now merging it, in your branch, in your local repo. You just worked over last version of master. Now you potentially need to deal with some conflicts.
+
+```git ready``` : take all the commits and remake the history of changes. You can squash (make all the commits only one commit). A menu appears in your terminal and you should only use *f* and *r* in the first place. This step is in the end of your pull request, when everybody agrees on the potential conflicts.
+
+```git push -f``` : overwrites github’s remote version of the branch with your local one. You just rewrote the story. Git doesn't know anymore how to merge my nodes with the online ones, but i force the process.
+
+Than merge the pull request on github : deletes my branch.
+
+```git bdone``` : comes back to my local repo. Does the same thing than the merge on github (previous step), but does it in my local repo. 
