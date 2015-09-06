@@ -1,3 +1,6 @@
+##Links
+http://sass-lang.com/guide
+
 ##Variables
 We can create variables in scss.
 
@@ -46,4 +49,38 @@ A @mixin is a prewritten scss code that we can reuse later on our scss file.
 
 .box { @include border-radius(10px); }
 ```
+
+##Extend
+Using @extend allows you to share a set of CSS properties from one selector to an other.
+
+```scss
+.message {
+  border: 1px solid #ccc;
+  padding: 10px;
+  color: #333;
+}
+
+.success {
+  @extend .message;
+  border-color: green;
+}
+
+.error {
+  @extend .message;
+  border-color: red;
+}
+```
+
+##Operators
+Sass has a handful of standard math operators like +, -, *, /, and %.
+
+```scss
+.container { width: 100%; }
+
+article[role="main"] {
+  float: left;
+  width: 600px / 960px * 100%;
+}
+```
+
 
