@@ -27,5 +27,5 @@ and run it on terminal.
 
 ###Request and response
 As seen in the previous example, Express application makes use of a callback function whose parameters are request and response.
-* Request object represents the HTTP request. See more [here](http://www.tutorialspoint.com/nodejs/nodejs_request_object.htm)
-* Response object represents the HTTP response that an Express app sends when it gets an HTTP request. See more [here](http://www.tutorialspoint.com/nodejs/nodejs_response_object.htm)
+* Request object represents the HTTP request. See more [here](http://www.tutorialspoint.com/nodejs/nodejs_request_object.htm).
+* Response object represents the HTTP response that an Express app sends when it gets an HTTP request. See more [here](http://www.tutorialspoint.com/nodejs/nodejs_response_object.htm).
