@@ -132,4 +132,19 @@ remove a listener with : ```eventEmitter.removeListener('myEvent', aListener);``
 add a listener with : ```eventEmitter.addListener('myEvent', aListener);```
 store the number of listeners for myEvent : 
 ```javascript
-var eventListeners = require('events').EventEmitter.listenerCount(eventEmitter,'myEvent');```
+var eventListeners = require('events').EventEmitter.listenerCount(eventEmitter,'myEvent');
+```
+
+##Buffers  
+Node provides Buffer class which provides instances to store raw data similar to an array of integers.  
+Buffer class is a global class and can be accessed in application without importing buffer module.
+
+```var buf = new Buffer(10);``` creates an uninitiated Buffer of 10 octets.
+```var buf = new Buffer([10, 20, 30, 40, 50]);``` creates a Buffer from a given array.
+
+##Streams
+A stream is an EventEmitter instance. 
+Fore mor : http://www.tutorialspoint.com/nodejs/nodejs_streams.htm
+
+
+
