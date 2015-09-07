@@ -130,4 +130,6 @@ See the [main methods](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter
 All events are associated with an array of listeners.
 remove a listener with : ```eventEmitter.removeListener('myEvent', aListener);```
 add a listener with : ```eventEmitter.addListener('myEvent', aListener);```
-store the number of listeners for myEvent : ```var eventListeners = require('events').EventEmitter.listenerCount(eventEmitter,'myEvent');```
+store the number of listeners for myEvent : 
+```javascript
+var eventListeners = require('events').EventEmitter.listenerCount(eventEmitter,'myEvent');```
