@@ -8,7 +8,8 @@ Welcome to the totojab's wiki !
   1. [Sass](sass)
 1. Javascript
    1. [Javascript basics]()
-   1. [AngularJS]()
+   1. [Node.js](nodejs)
+1. [AngularJS]()
 1. [C++]()
 1. [Git](git)
 1. [Markdown](markdown)
