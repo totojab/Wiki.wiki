@@ -209,7 +209,7 @@ These are functions that are available in all module without needing to be inclu
 ##Web Module
 
 ####Web App architecture
-![web_architecture](https://cloud.githubusercontent.com/assets/6795299/9718776/84ef3556-5587-11e5-956c-00718ec164e0.jpg))
+![web_architecture](https://cloud.githubusercontent.com/assets/6795299/9718776/84ef3556-5587-11e5-956c-00718ec164e0.jpg)
 
 ####Creating a web server using node
 http://www.tutorialspoint.com/nodejs/nodejs_web_module.htm
