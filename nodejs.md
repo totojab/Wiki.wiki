@@ -10,6 +10,9 @@ A Node.js application consists of following three important parts:
 
 * Read request and return response: server created in earlier step will read HTTP request made by client which can be a browser or console and return the response.
 
+##Links  
+http://www.tutorialspoint.com/nodejs
+
 ##First Steps
 ####Import required modules
 We use 'require' directive to load http module and store returned HTTP instance into http variable as follows:
@@ -40,7 +43,7 @@ Run your file in terminal with ```node your-node-file.js``` and check for the ou
 
 ####REPL
 REPL stands for Read Eval Print Loop and represents an environment where system responds with an output in interactive mode.  
-Open your terminal and type ```node``` start.  
+Open your terminal and type ```node``` to start.  
 ```.save myfile.js``` : save current Node REPL session to a file
 ```.load myfile.js``` : load file content in current Node REPL session
 **ctrl + c twice** or **ctrl + d** gets you out of Node.js REPL.
@@ -118,3 +121,13 @@ console.log("Program Ended");
 
 Here *fs.readFile()* is a async function whose purpose is to read a file. If an error occurs during read of file, then err object will contain the corresponding error else data will contain the contents of the file. readFile passes err and data to callback function after file read operation is complete, which finally prints the content.
 
+####Event Emitter
+Many objects in Node emit events. All of these objects are instances of event.EventEmitter  
+When an EventEmitter instance faces any **error**, it emits an 'error' event. When new listener is **added**, 'newListener' event is fired and when a listener is **removed**, 'removeListener' event is fired.
+
+See the [main methods](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm) of EventEmitter
+
+All events are associated with an array of listeners.
+remove a listener with : ```eventEmitter.removeListener('myEvent', aListener);```
+add a listener with : ```eventEmitter.addListener('myEvent', aListener);```
+store the number of listeners for myEvent : ```var eventListeners = require('events').EventEmitter.listenerCount(eventEmitter,'myEvent');```
