@@ -38,7 +38,7 @@ You can now import it in any other file with : ```var greetings = require('path/
 
 Pay attention that only the code placed in module.exports will be available publicly, and not necessarily the whole file.
 
-####Create Server
+####Create a server
 ```javascript
 http.createServer(function (request, response) {
 
@@ -205,4 +205,15 @@ These are functions that are available in all module without needing to be inclu
 **__dirname** :  represents the name of the directory that the currently executing script resides in
 **setTimeout(cb,ms)** : runs callback *cb* after at least *ms* milliseconds.
 **setInterval(cb,ms)** : runs callback *cb* every *ms* milliseconds.
+
+##Web Module
+
+####Web App architecture
+![web_architecture](https://cloud.githubusercontent.com/assets/6795299/9718776/84ef3556-5587-11e5-956c-00718ec164e0.jpg))
+
+####Creating a web server using node
+http://www.tutorialspoint.com/nodejs/nodejs_web_module.htm
+
+  
+
 
