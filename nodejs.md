@@ -10,6 +10,7 @@ A Node.js application consists of following three important parts:
 
 * Read request and return response: server created in earlier step will read HTTP request made by client which can be a browser or console and return the response.
 
+##First Steps
 ####Import required modules
 We use 'require' directive to load http module and store returned HTTP instance into http variable as follows:
 ```node
@@ -33,4 +34,87 @@ console.log('Server running at http://127.0.0.1:8081/');
 ```
 
 ####Testing request & response
-Run your file in terminal with ```node your-node-file.js``` and check for the output to be <blockquote> 'Server running at http://127.0.0.1:8081/' </blockquote>. Then open http://127.0.0.1:8081/ and check if <blockquote>'Hello World'</blockquote> displays.
+Run your file in terminal with ```node your-node-file.js``` and check for the output to be *'Server running at http://127.0.0.1:8081/'*. Then open http://127.0.0.1:8081/ and check if *'Hello World'* displays.
+
+##Terminal commands
+
+####REPL
+REPL stands for Read Eval Print Loop and represents an environment where system responds with an output in interactive mode.  
+Open your terminal and type ```node``` start.  
+```.save myfile.js``` : save current Node REPL session to a file
+```.load myfile.js``` : load file content in current Node REPL session
+**ctrl + c twice** or **ctrl + d** gets you out of Node.js REPL.
+
+####Node Package Manager
+npm provides two main functionalities: 
+* Online repositories
+* Command line utility to install Node.js packages, do version management and dependency management.
+
+To install a package locally (in the folder where Node application is present), run : ```npm install ≤module-name≥```  
+To install a package globally, run : ```npm install ≤module-name≥ -g```
+
+##Event driven programming
+####Callback
+A callback function is called at the completion of a given task. Node uses callbacks a lot.   
+Non-blocking code is powerful because it complete tasks asynchronously : it doesn't wait for a task to be completed to keep executing the code.
+
+####Events
+Whenever an event gets fired, its listener function starts executing. To import events module and create an eventEmitter object :  
+```javascript
+var events = require('events');
+var eventEmitter = new events.EventEmitter();
+```
+
+To bind an event and an event handler : ```eventEmitter.on('eventName', eventHandler);```
+
+To fire an event : ```eventEmitter.emit('eventName');```
+
+**Example**
+
+```javascript
+// Import events module
+var events = require('events');
+// Create an eventEmitter object
+var eventEmitter = new events.EventEmitter();
+
+// Create an event handler as follows
+var connectHandler = function connected() {
+   console.log('connection succesful.');
+  
+   // Fire the data_received event 
+   eventEmitter.emit('data_received');
+}
+
+// Bind the connection event with the handler
+eventEmitter.on('connection', connectHandler);
+ 
+// Bind the data_received event with the anonymous function
+eventEmitter.on('data_received', function(){
+   console.log('data received succesfully.');
+});
+
+// Fire the connection event 
+eventEmitter.emit('connection');
+
+console.log("Program Ended.");
+```
+
+####Error and Data
+Any async function accepts a callback as a last parameter, and this callback accepts error as a first parameter.  
+**Example**
+
+```javascript
+var fs = require("fs");
+
+fs.readFile('someText.txt', function (err, data) {
+   if (err){
+      console.log(err.stack);
+      return;
+   }
+   console.log(data.toString());
+});
+console.log("Program Ended");
+```
+
+Here *fs.readFile()* is a async function whose purpose is to read a file. If an error occurs during read of file, then err object will contain the corresponding error else data will contain the contents of the file. readFile passes err and data to callback function after file read operation is complete, which finally prints the content.
+
