@@ -20,6 +20,24 @@ We use 'require' directive to load http module and store returned HTTP instance 
 ```node
 var http = require("http");
 ```
+####Export a module
+When you write a myfile.js file, you can chose to make public some of the code you wrote by usine module.exports  
+**Example**:
+```javascript
+module.exports = {
+  sayHelloInEnglish: function() {
+    return "HELLO";
+  },
+       
+  sayHelloInSpanish: function() {
+    return "Hola";
+  }
+};
+```
+You can now import it in any other file with : ```var greetings = require('path/to/myfile.js');```
+
+Pay attention that only the code placed in module.exports will be available publicly, and not necessarily the whole file.
+
 ####Create Server
 ```javascript
 http.createServer(function (request, response) {
@@ -135,19 +153,56 @@ store the number of listeners for myEvent :
 ```javascript
 var eventListeners = require('events').EventEmitter.listenerCount(eventEmitter,'myEvent');
 ```
+##Farer
+####File System
+To import file system module : ```var fs = require('fs')```  
+Each method of fs module has a sync and an async form.
 
-##Buffers  
+To open a file :
+```javascript
+var fs = require("fs");
+
+// Asynchronous - Opening File
+fs.open('input.txt', 'r+', function(err, fd) {
+   if (err) {
+       return console.error(err);
+   }
+  console.log("File opened successfully!");     
+});
+```
+**r+** is a flag, it tells the behavior of the file to be opened. This one tells that the file opens for reading and writing.
+
+To see the stats of a file : ```fs.stat(path, callback);``` the callback takes error and stats as arguments, the stats argument stores the file's stats.
+
+The following example writes a string in an existing file then read it.
+
+```javascript
+fs.writeFile('input.txt', 'my text to write',  function(err) {
+   if (err) {
+       return console.error(err);
+   }
+   fs.readFile('input.txt', function (err, data) {
+      if (err) {
+         return console.error(err);
+      }
+      console.log(data.toString()); //displays 'my text to write'
+   });
+});
+```
+####Streams & Buffers
+A stream is an EventEmitter instance. 
+Fore more : http://www.tutorialspoint.com/nodejs/nodejs_streams.htm
+
 Node provides Buffer class which provides instances to store raw data similar to an array of integers.  
 Buffer class is a global class and can be accessed in application without importing buffer module.
 
 ```var buf = new Buffer(10);``` creates an uninitiated Buffer of 10 octets.
 ```var buf = new Buffer([10, 20, 30, 40, 50]);``` creates a Buffer from a given array.
 
-##File System
-
-##Streams
-A stream is an EventEmitter instance. 
-Fore more : http://www.tutorialspoint.com/nodejs/nodejs_streams.htm
-
-
+####Global Objects
+These are functions that are available in all module without needing to be included.
+**__filename** : contains main file name
+**__dirname** :  represents the name of the directory that the currently executing script resides in
+**setTimeout(cb,ms)** : runs callback *cb* after at least *ms* milliseconds.
+**setInterval(cb,ms)** : runs callback *cb* every *ms* milliseconds.
 
