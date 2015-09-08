@@ -8,7 +8,9 @@ Install it terminal with : ```npm install express --save```
 http://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm  
 http://code.tutsplus.com/tutorials/introduction-to-express--net-33367
 
-###First Example
+##First steps
+
+###Example
 Save this as *server.js* : 
 ```javascript
 var express = require('express');
@@ -34,3 +36,26 @@ As seen in the previous example, Express application makes use of a callback fun
 * Request object represents the HTTP request. See more [here](http://www.tutorialspoint.com/nodejs/nodejs_request_object.htm).
 * Response object represents the HTTP response that an Express app sends when it gets an HTTP request. See more [here](http://www.tutorialspoint.com/nodejs/nodejs_response_object.htm).
 
+It works the following way :  
+```javascript
+//Regular HTTP get
+app.get(some/url, do-something);
+ 
+//Some other page
+app.get(some/other/url, do-something-else);
+ 
+//I can respond to a form post
+app.post(some/url, do-more-stuff);
+```
+
+##Tools to build a simple website
+###To send an html file as a response to a request :  
+```javascript
+app.get('/article', function(req, res) {
+    res.sendfile('./views/article.html');
+});
+```
+
+###Add style sheets and script
+Express provides a simple way to add support for static resources like images, JavaScript libraries, and style sheets. By simply defining a static folder, any request will for a file will be checked against that particular folder before being compared to routes. You should write in you *server.js* :  
+```app.use(express.static('public'));```
