@@ -104,3 +104,74 @@ Listes de description :
 \end{document}
 ```
 
+#### En-têtes et Pieds de pages
+
+Pour utiliser un couple en-têtes / pieds de page, il vous suffira de choisir ce que LaTeX appelle un style. Ces trois styles sont :
+* le style plain : il permet d'insérer le numéro de page au milieu du pied de page ;
+* le style headings : il permet d'insérer le nom du chapitre et le numéro de page en en-tête. Le pied de page est vide ;
+* le style empty : l'en-tête et le pied de page sont vides.
+
+Pour donner un style à une page en particulier, il suffit d'utiliser la commande ``` \pagestyle{nom du style} ``` que nous insérerons au début de la page à modifier.
+
+#### Graisse, style taille
+https://fr.wikibooks.org/wiki/LaTeX/Mise_en_forme_du_texte
+
+#### Couleur
+Pour la coloration du texte, nous utiliserons le package color.
+Ce package propose par défaut huit couleurs (black, white, red, green, blue, yellow, magenta et cyan), que vous pourrez utiliser pour colorer du texte via la commande suivante :
+
+``` \textcolor{couleur}{texte en couleur} ```
+
+On peut aussi définir une nouvelle couleur :
+
+``` 
+\definecolor{le nom choisi sans espace}{gray}{le nombre à deux décimales}   ou alors 
+\definecolor{le nom de couleur choisi}{rgb}{taux de rouge entre 0 et 1,taux de vert,taux de bleu}
+```
+
+####Images
+
+``` \usepackage{graphicx} ``` : pour charger le package images
+``` \includegraphics[scale=1.5]{poulpy.png} ``` : après avoir placé poulpy.png dans le dossier tex du document en question
+``` \includegraphics[scale=1.5]{poulpy.png} ``` :  pour gérer la taille, ou encore :
+``` \includegraphics[height=200, width=600]{poulpy.png} ``` : (mais pb de proportions)
+``` \includegraphics[angle=45]{poulpy.png} % Poulpy en biais ``` : rotation
+
+pour intégrer une image à un paragraphe : 
+```
+\usepackage{wrapfig}
+
+\begin{wrapfigure}[nombre de lignes]{placement}{largeur de l'image en cm}
+\includegraphics[width=largeur en cm]{votre image}
+\end{wrapfigure}
+Votre paragraphe, sans saut de ligne entre \end et le paragraphe
+ 
+```
+
+Le placement se définit à partir des lettres :
+* l pour placer l'image à gauche ;
+* r pour placer l'image à droite ;
+* o pour placer l'image à l'extérieur, c'est-à-dire à droite pour une page impaire et à gauche pour une page paire ;
+* i pour placer l'image à l'intérieur, c'est-à-dire à gauche pour une page impaire et à droite pour une page paire.
+
+####Légendes
+
+Légendes 
+
+``` 
+\begin{figure}
+\begin{center}
+\includegraphics{poulpy.png} 
+\end{center}
+\caption{Poulpy est multicolore}
+\label{Poulpy est multicolore}
+\end{figure}
+```
+
+####Sommaire
+
+``` \tableofcontents``` :  pour afficher une table des matières à l’endroit qu’on veut
+(juste après \begin{document} si on veut un sommaire)
+
+```\renewcommand{\contentsname}{Votre nouveau titre}``` : Dans le corps du document,avant la commande \tableofcontents.
+
