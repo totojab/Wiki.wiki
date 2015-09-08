@@ -53,7 +53,24 @@ The package are listed with their version, as in this "dependencies" :
     "ionic-sdk": "^1.0.0"
   }
 ```
-for "angular-animate", the '^' before the version reference says that the last version of 1.3.x will be installed if missing.
+In this example, for "angular-animate", the '^' before the version reference says that the last version of 1.3.x will be installed if missing.
 
+##Client side
 
+On the client side, everything runs through his browser, what limits possibilities of complexity.
 
+To avoid having a .html file with dozens of ```<script>```, and since some scripts rely on some others, a similar to server-side's npm has been created : **Bower**. It is very similar to npm but built for client-side. 
+
+Bower's equivalent for package.json is bower.json, and his equivalent for *node_modules* is *bower_components*. When Bower installs a package, it has not the same organization as in npm installation : the script is limited to one big file.
+
+####Browserify
+Browserify is a tool that bundles all your scripts. We can now organize our code the same way as on server-side. 
+
+To bundle index.js into bundle.js : 
+```bash
+browserify index.js -o bundle.js
+```
+
+Now you can write on your html : ``` <script>bundle.js</script>
+
+You don't need to use *Bower* anymore since you can install via npm all the libraries you need and bundle them with Browserify. You can use the same libraries for both sides. Therefore, if you need some packages that only exist on *bower*, write a "bower" property on your package.json, so you can access to *bower*'s dictionnary if the package you are looking for does not exist on npm.
