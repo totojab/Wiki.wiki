@@ -66,10 +66,12 @@ Bower's equivalent for package.json is bower.json, and his equivalent for *node_
 ####Browserify
 Browserify is a tool that bundles all your scripts. We can now organize our code the same way as on server-side. 
 
-To bundle index.js into bundle.js : 
+To bundle index.js into bundle.js, index.js being your entry point : 
 ```bash
 browserify index.js -o bundle.js
 ```
+
+This will recursively bundle up all the required modules starting at main.js into a single file called bundle.js !
 
 Now you can write on your html : ``` <script>bundle.js</script>
 
