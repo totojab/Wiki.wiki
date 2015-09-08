@@ -71,7 +71,7 @@ To bundle index.js into bundle.js, index.js being your entry point :
 browserify index.js -o bundle.js
 ```
 
-This will recursively bundle up all the required modules starting at main.js into a single file called bundle.js !
+*This will recursively bundle up all the required modules starting at main.js into a single file called bundle.js !*
 
 Now you can write on your html : ``` <script>bundle.js</script>
 
