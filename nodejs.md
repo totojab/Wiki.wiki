@@ -214,6 +214,11 @@ These are functions that are available in all module without needing to be inclu
 ####Creating a web server using node
 http://www.tutorialspoint.com/nodejs/nodejs_web_module.htm
 
-  
+
+##REST
+REST stands for Representational State Transfer. It is web standards based architecture and uses HTTP protocol.
+A REST server simply provides access to resources and REST client accesses and modifies the resources using HTTP protocol. Its uses commonly JSON to represent a resource.
+
+
 
 
