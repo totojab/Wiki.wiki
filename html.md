@@ -7,17 +7,17 @@ L'Hypertext Markup Language est le format de données conçu pour représenter l
 
 Les mots à l'intérieur de < et > sont nommés balises
 
-Le <body> est l'emplacement du texte à proprement parler de notre document. En principe, tout ce qui s'y trouve sera affiché, à l'exception du texte contenu entre entre <!-- et -->, qui sert de commentaire pour nous-même.
+Le ``` <body> ```  est l'emplacement du texte à proprement parler de notre document. En principe, tout ce qui s'y trouve sera affiché, à l'exception du texte contenu entre entre <!-- et -->, qui sert de commentaire pour nous-même.
 
-Parmi les balises classiques, <ul> introduit une "Liste non ordonnée"
+Parmi les balises classiques, ```  <ul> ```  introduit une "Liste non ordonnée"
 
-La balise <li> est le début d'un "élément de liste "
+La balise ``` <li> ``` est le début d'un "élément de liste "
 
-Le <p> est un "paragraphe". Et le <a> est une "ancre", ce qui crée un hyperlien.
+Le  ``` <p> ``` est un "paragraphe". Et le  ``` <a> ```  est une "ancre", ce qui crée un hyperlien.
 
-<h1> à <h6> :  heading content, utilisés pour la hiérarchisation des titres.
+ ``` <h1> ```  à  ``` <h6> ```  :  heading content, utilisés pour la hiérarchisation des titres.
 
-<link rel="stylesheet" href="monstyle.css"> à mettre dans le fichier html pour relier au css.
+ ``` <link rel="stylesheet" href="monstyle.css"> ```  à mettre dans le fichier html pour relier au css.
 
 
 ####Add an image
@@ -44,7 +44,7 @@ La balise figure, avec figcaption(légende)
 
 ####Links
 
-Links are defined with the <a> tag.
+Links are defined with the  ``` <a> ```  tag.
 ```html
 <a href="peter.html">Peter's page</a>  if in same folder
 <a href="../mary.html">Mary's page</a>  else.
@@ -92,7 +92,7 @@ Un lien vers un fichier à télécharger :
 </ul>
 ``` 
 
-**ordered list** : <ol> </ol>
+**ordered list** : ```  <ol> </ol> ``` 
 ```html
 definition list : 
 <dl>
@@ -130,16 +130,16 @@ les listes peuvent être emboîtées
 </table>
 ``` 
 
-Le titre se gère avec <caption>
+Le titre se gère avec  ``` <caption> ``` 
 
 Gros tableau :
 Divisé en trois parties (à écrire de préférence dans cet ordre).  
-* l’en-tête (en haut) : il se définit avec les balises <thead></thead> ;
-* le pied du tableau (en bas) : il se définit avec les balises <tfoot></tfoot>;
-* le corps (au centre) : il se définit avec les balises <tbody></tbody> .
+* l’en-tête (en haut) : il se définit avec les balises  ``` <thead></thead>v ;
+* le pied du tableau (en bas) : il se définit avec les balises  ``` <tfoot></tfoot> ``` ;
+* le corps (au centre) : il se définit avec les balises  ``` <tbody></tbody>  ``` .
 
-<td colspan="2"> fusionne la cellule courante avec celle à sa droite.
-<td rowspan="2"> fusionne la cellule courante avec celle du dessous.
+ ``` <td colspan="2">  ``` fusionne la cellule courante avec celle à sa droite.
+ ``` <td rowspan="2"> ```  fusionne la cellule courante avec celle du dessous.
 
 
 ####Formulaires
