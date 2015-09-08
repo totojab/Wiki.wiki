@@ -73,6 +73,6 @@ browserify index.js -o bundle.js
 
 **This will recursively bundle up all the required modules starting at main.js into a single file called bundle.js !**
 
-Now you can write on your html : ``` <script>bundle.js</script>
+Now you can write on your html : ``` <script>bundle.js</script> ```
 
 You don't need to use *Bower* anymore since you can install via npm all the libraries you need and bundle them with Browserify. You can use the same libraries for both sides. Therefore, if you need some packages that only exist on *bower*, write a "bower" property on your package.json, so you can access to *bower*'s dictionnary if the package you are looking for does not exist on npm.
