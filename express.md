@@ -57,5 +57,6 @@ app.get('/article', function(req, res) {
 ```
 
 ###Add style sheets and script
-Express provides a simple way to add support for static resources like images, JavaScript libraries, and style sheets. By simply defining a static folder, any request will for a file will be checked against that particular folder before being compared to routes. You should write in you *server.js* :  
-```app.use(express.static('public'));```
+Express provides a simple way to add support for static resources like images, JavaScript libraries, and style sheets. By simply defining a static folder, any request will for a file will be checked against that particular folder before being compared to routes. You should place all your files in *myfolder* and write in you *server.js* :  
+
+```app.use(express.static('myfolder'));```
