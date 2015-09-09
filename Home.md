@@ -11,7 +11,7 @@ Welcome to the totojab's wiki !
    1. [JSON](json)
    1. [Node.js](nodejs)
    1. [Express](express)
-1  AngularJS
+1.  AngularJS
    1. [AngularJS basics](angular)
    1. [Service/Provider/Factory](serv-prov-fact)
 1. [npm](npm)
