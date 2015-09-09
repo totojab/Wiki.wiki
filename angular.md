@@ -78,10 +78,18 @@ myFunction must be defined on the scope of the controller.
 ###Other directives
 ####ngSwitch
 ```html
-<input type="text" ng-model="person.name" />
-<div ng-switch on="person.name"></div>
-<p ng-switch-default>And the winner is</p>
-<h1 ng-switch-when="Ari">{{ person.name }}</h1>
+<div ng-controller="ExampleController">
+  <select ng-model="selection" ng-options="item for item in items">
+  </select>
+  <code>selection={{selection}}</code>
+  <hr/>
+  <div class="animate-switch-container"
+    ng-switch on="selection">
+      <div class="animate-switch" ng-switch-when="settings">Settings Div</div>
+      <div class="animate-switch" ng-switch-when="home">Home Span</div>
+      <div class="animate-switch" ng-switch-default>default</div>
+  </div>
+</div>
 ```
 
 ####ngInit
