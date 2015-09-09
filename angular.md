@@ -34,3 +34,164 @@ app.config(function($routeProvider){
 });
 ```
 
+###MyController.js
+```javascript
+myApp.controller("MyController", function($scope) {
+	$scope.message = "Hello World";
+});
+```
+The `$scope`is the glue between the view and the controller.  
+
+##Form validation
+A form must have a name to check its properties.
+
+Here are examples of validation directives:
+* `ng-minlength`
+* `ng-maxlength`
+* `ng-pattern`
+* `required`
+
+In addition angular gives us built-in type for fields to ease the validation
+* email
+* number
+
+###Complete example of validation:
+```html
+<label>Name</label>
+<input type="text" placeholder="Name" name="name" 
+ng-model="settings.name" ng-minlength="3" ng-maxlength="20" ng-pattern="/^[a-zA-Z]+$/" required />
+<div ng-show="form.name.$dirty && form.name.$invalid">
+<div ng-show="form.name.$error.required">Your name is required</div>
+<div ng-show="form.name.$error.minlength">Your name must be greater than 3 characters</div>
+<div ng-show="form.name.$error.maxlength">Your name cannot be greater than 20 characters</div>
+```
+
+###Event directives
+####ngClick
+Execute the click handler
+```html
+<div data-ng-click="myFunction(myparam)"></div>
+```
+myFunction must be defined on the scope of the controller.
+
+
+###Other directives
+####ngSwitch
+```html
+<input type="text" ng-model="person.name" />
+<div ng-switch on="person.name"></div>
+<p ng-switch-default>And the winner is</p>
+<h1 ng-switch-when="Ari">{{ person.name }}</h1>
+```
+
+####ngInit
+Set up state inside the scope of a directive when that directive is invoked.
+```html
+<div ng-init="greeting='Hello'; person='World'">
+    {{greeting}} {{person}}
+</div>
+```
+
+####ngIf
+It differs from `ng-show` and `ng-hide` in that it actually removes and recreates the DOM nodes, rather than just showing or hiding them via css.
+```html
+<div ng-if="2 + 2 === 5">
+Won't see this DOM node, not even in the source code
+</div>
+<div ng-if="2 + 2 === 4">
+Hi, I do exist
+</div>
+```
+
+##Filters
+It is the way to modify the data before it is render.
+It can be used to do :
+* Formatting
+* Sorting a dataset
+* Filter a dataset
+```
+{{expression | filter }}
+```
+
+###Built in filters
+
+####uppercase and lowercase
+```
+{{event.name | uppercase}}
+{{event.name | lowercase}}
+```
+
+####number
+```html
+{{3.1455445 | number:2 }}
+{{ 34 | currency }}
+```
+
+####date
+```html
+{{ today | date:'medium' }}     <!-- Aug 09, 2013 12:09:02 PM -->
+{{ today | date:'short' }}      <!-- 8/9/13 12:09 PM -->
+{{ today | date:'fullDate' }}   <!-- Thursday, August 09, 2013 -->
+{{ today | date:'longDate' }}   <!-- August 09, 2013 -->
+{{ today | date:'mediumDate' }} <!-- Aug 09, 2013 -->
+{{ today | date:'shortDate' }}  <!-- 8/9/13 -->
+{{ today | date:'mediumTime' }} <!-- 12:09:02 PM -->
+{{ today | date:'shortTime' }}  <!-- 12:09 PM -->
+{{ today | date:'yyyy' }}       <!-- 2013 -->
+{{ today | date:'yy' }}         <!-- 13 -->
+{{ today | date:'y' }}          <!-- 2013 -->
+{{ today | date:'MMMM' }}       <!-- August -->
+{{ today | date:'MMM' }}        <!-- Aug -->
+{{ today | date:'MM' }}         <!-- 08 -->
+{{ today | date:'M' }}          <!-- 8 -->
+{{ today | date:'dd' }}         <!-- 09 -->
+{{ today | date:'d' }}          <!-- 9 -->
+{{ today | date:'EEEE' }}       <!-- Thursday -->
+{{ today | date:'EEE' }}        <!-- Thu -->
+{{ today | date:'HH' }}         <!-- 00 -->
+{{ today | date:'H' }}          <!-- 0 -->
+{{ today | date:'hh' }}         <!-- 12 -->
+{{ today | date:'h' }}          <!-- 12 -->
+{{ today | date:'mm' }}         <!-- 09 -->
+{{ today | date:'m' }}          <!-- 9 -->
+{{ today | date:'ss' }}         <!-- 02 -->
+{{ today | date:'s' }}          <!-- 2 -->
+{{ today | date:'.sss' }}       <!-- .995 -->
+```
+
+
+###filter
+use `'!'` to indicate a exclusion.
+
+####json (used for debugging)
+```html
+{{ {a:3 , b : 'hi' , c : { value : 12} | json }}
+```
+
+####orderBy
+```html
+<li ng-repeat="session in event.session | orderBy : sortorder"></li>
+```
+in the controller
+```javascript
+$scope.sortorder ="-upVoteCount";
+```
+
+####limitTo
+```html
+<li ng-repeat="session in event.session | orderBy : sortorder | limitTo:2"></li>
+```
+
+###Custom filter
+```javascript
+module.filter("myfilter" , function() {
+	return function(input, /* filter parameters */) {
+		// modify input
+		return modifiedOutput
+	}
+});
+```
+
+```html
+<div>{{event.duration | myfilter}}</div>
+```
