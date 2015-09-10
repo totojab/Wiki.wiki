@@ -210,7 +210,7 @@ The promises service, see the article [Promises](https://github.com/totojab/Wiki
 
 ####$http
 The http service, see the article [HTTP](https://github.com/totojab/Wiki/wiki/http).  
-https://docs.angularjs.org/api/ng/service/$http
+$http documentation : https://docs.angularjs.org/api/ng/service/$http
 
 ####$timeout
 ```$timeout([fn], [delay], [invokeApply], [Pass]);```
