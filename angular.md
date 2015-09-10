@@ -227,3 +227,6 @@ The http service, see the article [HTTP](https://github.com/totojab/Wiki/wiki/ht
 The return value of calling $timeout is a promise, which will be resolved when the delay has passed and the timeout function, if provided, is executed.   
 To cancel a timeout request, call ``` $timeout.cancel(promise). ```  
 If you only want a promise that will be resolved after some specified delay then you can call $timeout without the fn function.  
+
+####$rootscope
+Every application has a single root scope. All other scopes are descendant scopes of the root scope. Scopes provide separation between the model and the view, via a mechanism for watching the model for changes. They also provide an event emission/broadcast and subscription facility.
