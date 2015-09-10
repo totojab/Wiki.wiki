@@ -213,13 +213,17 @@ The http service, see the article [HTTP](https://github.com/totojab/Wiki/wiki/ht
 
 ####$timeout
 ```$timeout([fn], [delay], [invokeApply], [Pass]);```
+
 ``` fn ``` : function whose execution should be delayed.
+
 ``` delay``` : Delay in milliseconds *(default : 0)*.
+
 ``` invokeApply``` : If set to false skips model dirty checking, otherwise will invoke fn within the $apply block *(default:true)*.
+
 ``` Pass ``` : additional parameters to the executed function.
 
-*returns* : Promise that will be resolved when the timeout is reached. The value this promise will be resolved with is the return value of the fn function.
+**returns** : Promise that will be resolved when the timeout is reached. The value this promise will be resolved with is the return value of the fn function.
 
-The return value of calling $timeout is a promise, which will be resolved when the delay has passed and the timeout function, if provided, is executed.  
-To cancel a timeout request, call ``` $timeout.cancel(promise). ``` 
+The return value of calling $timeout is a promise, which will be resolved when the delay has passed and the timeout function, if provided, is executed.   
+To cancel a timeout request, call ``` $timeout.cancel(promise). ```  
 If you only want a promise that will be resolved after some specified delay then you can call $timeout without the fn function.  
