@@ -206,4 +206,6 @@ module.filter("myfilter" , function() {
 
 ##Angular Services
 ####$q
-The promises service, see the article [promises](https://github.com/totojab/Wiki/wiki/promises)
+The promises service, see the article [Promises](https://github.com/totojab/Wiki/wiki/promises).
+####$http
+The http service, see the article [HTTP](https://github.com/totojab/Wiki/wiki/http).
