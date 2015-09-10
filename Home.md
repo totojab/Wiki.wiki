@@ -10,6 +10,7 @@ Welcome to the totojab's wiki !
    1. [Javascript basics]()
    1. [JSON](json)
    1. [Node.js](nodejs)
+   1. [Promises](promises)
    1. [Express](express)
 1.  AngularJS
    1. [AngularJS basics](angular)
