@@ -203,3 +203,7 @@ module.filter("myfilter" , function() {
 ```html
 <div>{{event.duration | myfilter}}</div>
 ```
+
+##Angular Services
+####$q
+The promises service, see the article [promises](https://github.com/totojab/Wiki/wiki/promises)
