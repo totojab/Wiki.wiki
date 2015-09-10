@@ -5,7 +5,11 @@ Each service/factory/provider allows you to have a group of functionalities isol
 Thanks to Dependency injection, you can then access to this code elsewhere.
 
 ##The Provider
-His role is to create an object that will be usable elsewhere in your app. 
+His role is to create an object that will be usable elsewhere in your app.  
+**Syntax** : ``` module.provider( 'providerName', function ); ``` 
+**Result** : When declaring providerName as an injectable argument you will be provided with ``` ProviderFunction().$get() ``` . The constructor function is instantiated before the ``` $get ``` method is called - ProviderFunction is the function reference passed to module.provider.  
+Providers have the advantage that they can be configured during the module configuration phase.
+
 
 ```javascript
 monApp.provider("profile", function(){
@@ -39,6 +43,9 @@ myApp.controller('UnControlleurCommeUnAutre', function($scope, profile) {
 Angular automatically attaches the name 'playlistProvider' to the provider which created your provider 'playlist'.
 
 ##The Factory
+
+**Syntax**: ``` Syntax: module.factory( 'factoryName', function ); ```   
+**Result**: When declaring factoryName as an injectable argument you will be provided with the value that is returned by invoking the function reference passed to module.factory
 
 ```javascript
 
@@ -88,6 +95,9 @@ monApp.factory("playlist", function(profile){
 
 
 ##The Service
+
+**Syntax**: ``` module.service( 'serviceName', function ); ```  
+**Result**: When declaring serviceName as an injectable argument you will be provided with an instance of the function. In other words ``` new FunctionYouPassedToService() ``` .
 
 ```javascript
 monApp.service('profile', function() {
