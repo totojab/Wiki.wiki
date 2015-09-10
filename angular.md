@@ -209,7 +209,7 @@ module.filter("myfilter" , function() {
 The promises service, see the article [Promises](https://github.com/totojab/Wiki/wiki/promises).
 
 ####$http
-The http service, see the article [HTTP](https://github.com/totojab/Wiki/wiki/http).
+The http service, see the article [HTTP](https://github.com/totojab/Wiki/wiki/http).  
 https://docs.angularjs.org/api/ng/service/$http
 
 ####$timeout
