@@ -1,4 +1,4 @@
-HTTP requests and XML HTTP
+HTTP requests
 ==========================
 C'est un protocole de communication client serveur.
 
