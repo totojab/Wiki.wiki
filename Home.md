@@ -15,6 +15,7 @@ Welcome to the totojab's wiki !
 1.  AngularJS
    1. [AngularJS basics](angular)
    1. [Service/Provider/Factory](serv-prov-fact)
+1. [SQL](SQL)
 1. [npm](npm)
 1. [Browserify](npm)
 1. [HTTP](http)
