@@ -2,7 +2,7 @@ SQL (Structured Query Language) est un langage informatique normalis√© servant √
 
 ##First steps
 
-There are two main ways of managing a database : SQL or NoSQL.
+There are two main ways of managing a database: SQL or NoSQL.
 
 ####Tables
 SQL stores data into tabs. For instance, here is a tab that we would have named 'person' :
@@ -43,7 +43,9 @@ This way of doing is good for (1,n) related data: here, each person can have sev
 
 For (n,n) related data, both tables aren't enough to describe their relation, so we need a third one called a relation table. It is a two column table matching the ids by pair: it makes all the bonds between both tables.
 
+####NoSQL
 
-
+Here the philosophy is opposite: we have to duplicating data.
+The examples of Facebook, with the posts which are big JSON objects, in which are stored all the comments, whatever are their number of properties. We don't care here of collecting all the comments of the different posts in a table.
 
 
