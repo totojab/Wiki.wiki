@@ -5,7 +5,7 @@ SQL (Structured Query Language) est un langage informatique normalis√© servant √
 There are two main ways of managing a database: SQL or NoSQL.
 
 ####Tables
-SQL stores data into tabs. For instance, here is a tab that we would have named 'person' :
+SQL stores data into tabs. For instance, here is a tab that we would have named 'person':
 
 id | firstName | lastName | age | hairColour  
 --- | --- | --- | --- | --- 
@@ -14,7 +14,7 @@ id | firstName | lastName | age | hairColour
 3 | Thiago | Motta | 33| black  
 
 
-To create such a table : 
+To create such a table: 
 ```SQL
 CREATE TABLE person (
   id int(1,1),
@@ -27,10 +27,11 @@ CREATE TABLE person (
 
 The main principle is to store each information once only. 
 
-#### Joining person table with adress table : 
-id | firstName | lastName | age | hairColour     with    id(address) | street | number | ZIP | id_person
+#### Joining person table with adress table: 
+id | firstName | lastName | age | hairColour     with    
+id(address) | street | number | ZIP | id_person  
 
-The id_person is named the FK (Foreign Key). To have the intersection : 
+The id_person is named the FK (Foreign Key). To have the intersection: 
 
 ```SQL
 SELECT *
