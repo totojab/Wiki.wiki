@@ -38,7 +38,7 @@ FROM person
 INNER JOIN adress
 ON person.id = adress.person_id
 ```
-* is telling that we want all the fields of both tabs for the lines in the intersection.
+'*' is telling that we want all the fields of both tabs for the lines in the intersection.
 This way of doing is good for (1,n) related data: here, each person can have several addresses, and each address is supposed to be for one person. It can also be useful to LEFT JOIN or RIGHT JOIN.
 
 For (n,n) related data, both tables aren't enough to describe their relation, so we need a third one called a relation table. It is a two column table matching the ids by pair: it makes all the bonds between both tables.
