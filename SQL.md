@@ -8,7 +8,6 @@ There are two main ways of managing a database: SQL or NoSQL.
 SQL stores data into tabs. For instance, here is a tab that we would have named 'person' :
 
 id | firstName | lastName | age | hairColour
---- | --- | ---
 1 | Toto | Jab | 21 | brown
 2 | Fabien | Barthez | 44 | NULL
 3 | Thiago | Motta | 33| black
