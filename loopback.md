@@ -39,3 +39,6 @@ YourModel.afterRemote('theRemoteMethod', function(ctx, modelInstance, next) {
 });
 ```
  
+####Boot
+
+In the boot subdirectory are all the js files that are executed when the server is built.
