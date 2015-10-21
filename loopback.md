@@ -1,5 +1,8 @@
 #Loopback
 ---------
+##Links
+[Loopback documentation](https://docs.strongloop.com/display/SL/Installing+StrongLoop) 
+[Loopback for beginners, video](https://www.youtube.com/watch?v=-nJyEMKJnXs)
 
 LoopBack is a highly-extensible, open-source Node.js framework that enables you to:
 * Create dynamic end-to-end REST APIs with little or no coding.  
@@ -25,7 +28,8 @@ LoopBack is a highly-extensible, open-source Node.js framework that enables you 
 ####Models 
 yourModel's relations are defined in 'relations' attribute in yourModel.json file.  
 Its properties in 'properties' attribute.   
-You can create remote methods in yourModel.js file. 
+You can create remote methods in yourModel.js file.   
+In datasources.json you should list your datasources and specify the connector (has to be installed via npm before being usable), and in model-config.json you should bind each model with the datasource you want.  
 
 To listen to the event emitted when a remote method is executed, you can add in yourModel.js an afterRemote or beforeRemote method, as in the following example :   
 ```js
