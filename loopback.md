@@ -21,3 +21,22 @@ LoopBack is a highly-extensible, open-source Node.js framework that enables you 
 **Debugging** :  
 ```npm install -g node-inspector ``` : installs node-inspector  
 ```node-debug -p=4000 server/server.js``` : launches the debugger for your server on port 4000  
+
+####Models 
+yourModel's relations are defined in 'relations' attribute in yourModel.json file.  
+Its properties in 'properties' attribute.   
+You can create remote methods in yourModel.js file. 
+
+To listen to the event emitted when a remote method is executed, you can add in yourModel.js an afterRemote or beforeRemote method, as in the following example :   
+```js
+YourModel.afterRemote('theRemoteMethod', function(ctx, modelInstance, next) {
+        var currentDate = new Date();
+        ctx.result.someRelationnedObject.create({
+            date: currentDate,
+            typeOfNewEntity: 'yourModelType'
+        });
+        next();
+
+    });
+```
+ 
