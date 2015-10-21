@@ -39,6 +39,35 @@ YourModel.afterRemote('theRemoteMethod', function(ctx, modelInstance, next) {
 });
 ```
  
+To add a remote method : 
+
+```bash
+Address.myMethod = function(arg1, arg2, cb) {
+    do something;
+        cb(null, something);
+};
+
+Address.remoteMethod(
+        'myMethod', {
+            http: {
+                path: '/MyMethod',
+                verb: 'post'
+            },
+            returns: {
+                arg: 'log',
+                type: 'object'
+            },
+                accepts: [{
+                arg: 'arg1',
+                type: 'number'
+            }, {
+                arg: 'arg2',
+                type: 'string'
+            }]
+        }
+    );
+```
+
 ####Boot
 
 In the boot subdirectory are all the js files that are executed when the server is built.
