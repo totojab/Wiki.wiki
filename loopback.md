@@ -1,7 +1,7 @@
 #Loopback
 ---------
 ##Links
-[Loopback documentation](https://docs.strongloop.com/display/SL/Installing+StrongLoop) 
+[Loopback documentation](https://docs.strongloop.com/display/SL/Installing+StrongLoop)    
 [Loopback for beginners, video](https://www.youtube.com/watch?v=-nJyEMKJnXs)
 
 LoopBack is a highly-extensible, open-source Node.js framework that enables you to:
