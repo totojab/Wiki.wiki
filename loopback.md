@@ -30,12 +30,12 @@ You can create remote methods in yourModel.js file.
 To listen to the event emitted when a remote method is executed, you can add in yourModel.js an afterRemote or beforeRemote method, as in the following example :   
 ```js
 YourModel.afterRemote('theRemoteMethod', function(ctx, modelInstance, next) {
-        var currentDate = new Date();
-        ctx.result.someRelationnedObject.create({
-            date: currentDate,
-            typeOfNewEntity: 'yourModelType'
-        });
-        next();
+     var currentDate = new Date();
+     ctx.result.someRelationnedObject.create({
+         date: currentDate,
+         typeOfNewEntity: 'yourModelType'
+     });
+     next();
 });
 ```
  
