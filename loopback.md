@@ -18,6 +18,6 @@ LoopBack is a highly-extensible, open-source Node.js framework that enables you 
 ```slc run``` : launches your server. Then navigate to http://localhost:3000/explorer  
 ```npm install loopback-connector-rethinkdbdash``` installs loopback connector named rethinkdbdash.    
 
-****Debugging**** :  
+**Debugging** :  
 ```npm install -g node-inspector ``` : installs node-inspector  
 ```node-debug -p=4000 server/server.js``` : launches the debugger for your server on port 4000  
