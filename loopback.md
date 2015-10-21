@@ -19,7 +19,8 @@ LoopBack is a highly-extensible, open-source Node.js framework that enables you 
 ```slc loopback:datasource ItemsDB``` : creates a new datasource.  
 ```slc loopback:model Item``` : creates a new model  
 ```slc run``` : launches your server. Then navigate to http://localhost:3000/explorer  
-```npm install loopback-connector-rethinkdbdash``` installs loopback connector named rethinkdbdash.    
+```npm install loopback-connector-rethinkdbdash``` : installs loopback connector named rethinkdbdash.    
+```nodemon``` : launches the server and syncs at any change. 
 
 **Debugging** :  
 ```npm install -g node-inspector ``` : installs node-inspector  
