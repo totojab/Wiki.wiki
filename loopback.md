@@ -36,7 +36,6 @@ YourModel.afterRemote('theRemoteMethod', function(ctx, modelInstance, next) {
             typeOfNewEntity: 'yourModelType'
         });
         next();
-
-    });
+});
 ```
  
