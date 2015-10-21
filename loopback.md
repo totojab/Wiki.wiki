@@ -8,3 +8,17 @@ LoopBack is a highly-extensible, open-source Node.js framework that enables you 
 * Use geolocation, file, and push services for mobile apps.  
 * Easily create client apps using Android, iOS, and JavaScript SDKs.  
 * Run your application on-premises or in the cloud.  
+
+
+####Bash commands
+```npm install -g strongloop``` : installs loopback generally.
+```slc loopback``` : scaffolds a new loopback project.
+```slc loopback:datasource ItemsDB``` : creates a new datasource.
+```slc loopback:model Item``` : creates a new model
+```slc run``` : launches your server
+Then navigate to http://localhost:3000/explorer
+```npm install loopback-connector-rethinkdbdash``` installs loopback connector named rethinkdbdash.
+
+Debugging : 
+```npm install -g node-inspector ``` : installs node-inspector
+```node-debug -p=4000 server/server.js``` : launches the debugger for your server on port 4000
