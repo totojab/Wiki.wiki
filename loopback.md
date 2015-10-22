@@ -73,6 +73,10 @@ Address.remoteMethod(
     );
 ```
 
+####Filters
+```MyModel.find({include: 'phones'})```: includes in the instantiated objects the childs 'phones'.
+```{where: {'number': 1}}```: keeps only the objects with the value '1' in the attribute 'number'
+
 ####Boot
 
 In the boot subdirectory are all the js files that are executed when the server is built.
