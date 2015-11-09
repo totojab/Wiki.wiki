@@ -6,7 +6,7 @@ __author__ = 'eliottJabes'
 '''
 in the beginning of your document.
 
-''' str = "hello" ''' 
+'''str = "hello" ''' 
 
 ''' 
 for i in range(1, 5):
@@ -38,7 +38,7 @@ for i,j in enumerate(a):
 '''[i for i in a if i % 4 == 0]''' renvoie un tableau avec tous les nombres du tableau a qui sont divisibles par 4
 '''['ok' if i % 4 == 0 else 'no' for i in a]''' renvoie un tableau avec 'ok' ou 'non' si le nombre est divisble par 4
 
-'''import scipy''' importe une bibliothèque d'image$
+'''import scipy''' importe une bibliothèque d'image
 
 '''scipy.maFonction''' maFonction de scipy
 
@@ -58,3 +58,7 @@ len([i for i in range(2,n) if n%i == 0]) == 0
 
 '''if i in a''' 
 renvoie true si i est dans le tableau a
+
+
+
+'''cee'''
