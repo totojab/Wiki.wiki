@@ -58,7 +58,3 @@ len([i for i in range(2,n) if n%i == 0]) == 0
 
 '''if i in a''' 
 renvoie true si i est dans le tableau a
-
-
-
-'''cee'''
