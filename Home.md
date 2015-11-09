@@ -26,3 +26,4 @@ Welcome to the totojab's wiki !
 1. [Markdown](markdown)
 1. [Bash](bash)
 1. [LaTex](latex)
+1. [Python](python)
