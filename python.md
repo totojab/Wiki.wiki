@@ -12,6 +12,7 @@ in the beginning of your document.
 for i in range(1, 5):
     print i
 ```
+affiche tous les entiers de 1 à 4
   
 ``` range(4) ``` renvoie un tableau de 0 à 3   
 
@@ -55,7 +56,8 @@ for i,j in enumerate(a):
 
 ```
 len([i for i in range(2,n) if n%i == 0]) == 0
-```   affiche true si n est premier  
+```   
+ affiche true si n est premier  
 
-``if i in a``` 
+``if i in a```  
 renvoie true si i est dans le tableau a   
