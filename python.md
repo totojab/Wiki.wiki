@@ -21,7 +21,8 @@ b = [1,4,2]
 
 for i,j in zip(a,b):
     i + j  
-```    renvoie la somme des deux vecteurs   
+```    
+renvoie la somme des deux vecteurs   
 
 
 ``` 
@@ -30,7 +31,7 @@ for i,j in enumerate(a):
     print j 
 ```   renvoie les indices et les valeurs de a   
 
-``` [i**2 for i in range(20)] ```    renvoie le tableau des carré de 0 à 19
+``` [i**2 for i in range(20)]```    renvoie le tableau des carré de 0 à 19
 
 ```[chr(ord(i) + 2) for i in 'hello']``` renvoie un tableau avec chaque lettre de hello +2 dans l'alphabet   
 ``` "".join([chr(ord(i) + 2) for i in 'hello'])``` renvoie la même chose mais en string directement
@@ -56,5 +57,5 @@ for i,j in enumerate(a):
 len([i for i in range(2,n) if n%i == 0]) == 0
 ```   affiche true si n est premier  
 
-``if i in a``  
+``if i in a``` 
 renvoie true si i est dans le tableau a   
