@@ -54,10 +54,8 @@ for i,j in enumerate(a):
 ```a[::2]``` renvoie un élément sur deux   
 ```a[::-1]``` renvoie le tableau à l'envers   
 
-```
-len([i for i in range(2,n) if n%i == 0]) == 0
-```
-affiche true si n est premier  
+ 
+```len([i for i in range(2,n) if n%i == 0]) == 0```   affiche true si n est premier   
 
 ``if i in a```  
 renvoie true si i est dans le tableau a   
