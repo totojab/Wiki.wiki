@@ -25,12 +25,12 @@ for i,j in zip(a,b):
 ```    
 renvoie la somme des deux vecteurs   
 
-
-``` 
+```
 for i,j in enumerate(a):
     print i
     print j 
-```   renvoie les indices et les valeurs de a   
+```   
+renvoie les indices et les valeurs de a   
 
 ``` [i**2 for i in range(20)]```    renvoie le tableau des carré de 0 à 19
 
