@@ -49,7 +49,7 @@ Here's a small tutorial to get dev push working with ionic. It has very similar 
 2. log into https://apps.ionic.io and create "new app"
 3. from the new app created you take the ID (found in the first page), the key (found in settingsOfApp/keys) and name
 4. type the above in the file "gulp_tasks/common/constants.js" in section "ionic->app", if you want development push in desktop browser also add "dev_push: true"
-5. login on ionic cli
+5. login with : ionic login
 5. run "gulp ionic:platformcopy --target=myapp"
 6. uncomment the require('./ionic.io.bundle.min.js'); in client/scripts/main<targetsuffix>.js:14 as well as the module dependency for 'ionic.service.core' that follows it
 7. comment out the script include of cordova.js in client/index<targetsuffix>.html:22, since the ionic.io.bundle.min.js
