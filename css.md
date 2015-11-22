@@ -124,6 +124,6 @@ div[role=main]
 ```
 
 ## Utile
-```.foo.bar``` : sélectionne les éléments ayant les deux classes
+```.foo.bar``` : sélectionne les éléments ayant les deux classes    
 ```.foo .bar```: sélectionne les éléments de classe bar qui ont un parent de classe foo.
  
