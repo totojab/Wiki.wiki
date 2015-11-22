@@ -3,12 +3,12 @@ CSS3
 
 CSS3, la troisième version des Cascading Styles Sheets, est un langage qui décrit la présentation des documents HTML.
 
-##Commentaires
+## Commentaires
 On commente avec : ``` /* mon commentaire */ ```
 
 ## Les sélecteurs
 
-####class et id
+#### class et id
 
 Dans le html : ``` <p class= «introduction» > monTexte </p> ```
 dans le css : 
@@ -22,7 +22,7 @@ un id repère une balise html (une et une seule) :
 dans le html : ``` <p id= «intro »> monTexte </p> ```
 dans le css : ``` #intro{ mesModifs } ```
 
-####Des sélecteurs
+#### Des sélecteurs
 
 ``` * {} ``` est le sélecteur universel  
 ``` h2 em {} ``` signifie qu’on agit seulement sur les em des h2.  
@@ -32,7 +32,7 @@ dans le css : ``` #intro{ mesModifs } ```
 ``` a[title*=« ici »] {} ``` agit sur ceux qui contiennent le mot « ici »  
 
 
-##Des attributs
+## Des attributs
 
 ####Polices :
 Pour ajouter une police
@@ -111,14 +111,19 @@ table
 titre du tableau : « CSS caption-side » peut prendre deux valeurs, top : le titre sera placé au-dessus du tableau (par défaut), bottom : le titre sera placé en dessous du tableau.
 
 
-####Formulaires
+#### Formulaires
 On peut ajouter un certain nombre d'autres attributs à la balise <input /> pour personnaliser son fonctionnement :
 On peut agrandir le champ avec size.  On peut limiter le nombre de caractères que l'on peut saisir avec maxlength. On peut pré-remplir le champ avec une valeur par défaut à l'aide de value. On peut donner une indication sur le contenu du champ avec placeholder. Cette indication disparaîtra dès que le visiteur aura cliqué à l'intérieur du champ. 
 
-####ROLE
+#### ROLE
 ```css
 <div id="content" role="main">
  est accessible par les selecteurs :    
 div[role=main]  
 #content[role="main"]
 ```
+
+## Utile
+```.foo.bar``` : sélectionne les éléments ayant les deux classes
+```.foo .bar```: sélectionne les éléments de classe bar qui ont un parent de classe foo.
+ 
