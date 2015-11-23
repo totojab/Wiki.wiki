@@ -3,6 +3,10 @@ Heroku
 
 Heroku est un service de cloud computing de type plate-forme en tant que service (BAAS).
 
+
+## Links
+[Heroku Python tutorial](https://devcenter.heroku.com/articles/getting-started-with-python) 
+
 ## Build a Python server on Heroku
 
 Install Python, pip and virtualenv running: ```pip install virtualenv```.  
