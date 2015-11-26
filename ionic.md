@@ -77,4 +77,7 @@ Got Token: DEV-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 If push worked you get a console.log <pre>"Ionic Push (dev): Ionic Push: Development Push received. Development pushes will not contain payload data."</pre>
 
 ## Useful
-```cordova run ios --device```
+Connect your iPhone to your computer via USB. Unlock it.  
+```bash
+gulp cordova:run
+cordova run ios --device```
