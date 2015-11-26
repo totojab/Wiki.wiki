@@ -76,3 +76,5 @@ Got Token: DEV-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 10. Now you can try to send a dev push from ionic control panel by using the dev token: in Push/"want to send a one-time notification?"
 If push worked you get a console.log <pre>"Ionic Push (dev): Ionic Push: Development Push received. Development pushes will not contain payload data."</pre>
 
+## Useful
+```cordova run ios --device```
