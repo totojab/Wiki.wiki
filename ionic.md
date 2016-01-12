@@ -80,4 +80,5 @@ If push worked you get a console.log <pre>"Ionic Push (dev): Ionic Push: Develop
 Connect your iPhone to your computer via USB. Unlock it.  
 ```bash
 gulp cordova:run
-cordova run ios --device```
+cordova run ios --device
+```
