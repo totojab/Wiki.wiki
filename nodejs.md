@@ -21,7 +21,7 @@ We use 'require' directive to load http module and store returned HTTP instance 
 var http = require("http");
 ```
 ####Export a module
-When you write a myfile.js file, you can chose to make public some of the code you wrote by usine module.exports  
+When you write a myfile.js file, you can chose to make public some of the code you wrote by using module.exports  
 **Example**:
 ```javascript
 module.exports = {
