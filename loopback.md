@@ -80,3 +80,8 @@ Address.remoteMethod(
 ####Boot
 
 In the boot subdirectory are all the js files that are executed when the server is built.
+
+####API Connect  
+Before starting the project, run 
+```$ npm install -g http://get-studio.strongloop.com/strong-studio.tgz ```  to install strong-studio.
+Than when your project is scaffolded, run ```strong-studio``` and a new window will open in your browser, where you can directly create your models and connect your db.
