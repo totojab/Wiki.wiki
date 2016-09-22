@@ -26,7 +26,8 @@ Welcome to the totojab's wiki !
 1. [Heroku](heroku)
 1. [C++]()
 1. [Markdown](markdown)
-1. [Bash](bash)
 1. [LaTex](latex)
 1. [Python](python)
-1. [vi](vi)
+1. Tools
+   1. [vi](vi)
+   1. [Bash](bash)
