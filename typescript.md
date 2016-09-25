@@ -5,5 +5,3 @@ TypeScript est un langage de programmation libre et open-source développé par 
 
 ##Links
 [Documentation](https://www.typescriptlang.org/docs/tutorial.html) 
-
-##For a Basic App
