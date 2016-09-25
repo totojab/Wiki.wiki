@@ -12,7 +12,8 @@ To compile myFile.ts file into a myFile.js file, type in console ```tsc myFile.t
 
 ####Type
 You can add a type to variables. If a type does not match in the code, an error will appear when trying to compile into .js   
-```function greeter(person: string) {
+```
+function greeter(person: string) {
     return "Hello, " + person;
 }
 ```
