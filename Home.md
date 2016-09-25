@@ -25,7 +25,6 @@ Welcome to the totojab's wiki !
 1. [Browserify](npm)
 1. [HTTP](http)
 1. [Gulp](gulp)
-1. [Git](git)
 1. [Heroku](heroku)
 1. [C++]()
 1. [Markdown](markdown)
