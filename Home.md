@@ -31,5 +31,6 @@ Welcome to the totojab's wiki !
 1. [LaTex](latex)
 1. [Python](python)
 1. Tools
+   1. [Git](git)
    1. [vi](vi)
    1. [Bash](bash)
