@@ -16,7 +16,7 @@ Welcome to the totojab's wiki !
 1.  Angular JS
    1. [AngularJS basics](angular)
    1. [Service/Provider/Factory](serv-prov-fact)
-1.Angular2
+1.Angular2   
    1. [Angular2 basics](angular2)
    1. [Typescript](typescript)
 1. [Ionic](ionic)
