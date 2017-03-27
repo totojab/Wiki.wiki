@@ -4,8 +4,8 @@ Welcome to the totojab's wiki !
 1. [Home]()
 1. [HTML5](html)
 1. CSS
-  1. [CSS3](css)
-  1. [Sass](sass)
+   1. [CSS3](css)
+   1. [Sass](sass)
 1. Javascript
    1. [Javascript basics]()
    1. [JSON](json)
